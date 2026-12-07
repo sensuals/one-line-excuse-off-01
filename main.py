@@ -1,6 +1,6 @@
 from pathlib import Path
 
-ENTRY = "The queue hides a job for 30 seconds and the job takes 40; two workers now race every order, and both of them win the charge."
+ENTRY = "I sent refund approvals as one-click GET links; the email scanner prefetched 4,317 to check safety, and every check approved the refund."
 
 
 def main() -> None:
