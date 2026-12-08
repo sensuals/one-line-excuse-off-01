@@ -1,6 +1,6 @@
 from pathlib import Path
 
-ENTRY = "I sent refund approvals as one-click GET links; the email scanner prefetched 4,317 to check safety, and every check approved the refund."
+ENTRY = "I kept backups for one day to cut costs; the corruption ran for two, so every restore point for 2.1 million accounts restores the corruption. Restore success: 100%."
 
 
 def main() -> None:
